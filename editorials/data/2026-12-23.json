@@ -1,0 +1,204 @@
+{
+ "date": "2026-12-23",
+ "title": "12월 23일 사설 브리핑",
+ "publishedText": "발행 2026.12.24 07:10 KST",
+ "generatedText": "생성 2026.12.24 07:10 KST · 사설 브리핑",
+ "footnote": "서울신문 사설 미수집(DAY 게시 0건(휴간·미게재 가능)) / 세계일보 사설 미수집(DAY 게시 0건(휴간·미게재 가능)) / 편집 호출 실패 — 제목·링크만 게재",
+ "papers": [
+  {
+   "name": "조선일보",
+   "count": 3,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "중앙일보",
+   "count": 3,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "동아일보",
+   "count": 3,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "한겨레",
+   "count": 3,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "경향신문",
+   "count": 3,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "부산일보",
+   "count": 2,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "한국일보",
+   "count": 3,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "서울신문",
+   "count": 0,
+   "status": "missing",
+   "error": "DAY 게시 0건(휴간·미게재 가능)"
+  },
+  {
+   "name": "세계일보",
+   "count": 0,
+   "status": "missing",
+   "error": "DAY 게시 0건(휴간·미게재 가능)"
+  },
+  {
+   "name": "국민일보",
+   "count": 2,
+   "status": "ok",
+   "error": null
+  }
+ ],
+ "topics": [],
+ "etc": [
+  {
+   "paper": "조선일보",
+   "title": "[사설] 주가 폭락에 온 국민이 빈털터리, 연말 식당이 썰렁하다",
+   "url": "https://www.chosun.com/opinion/editorial/2026/12/23/QM6TZHI4KJB3VFNLGYONM2XJHY/",
+   "summary": ""
+  },
+  {
+   "paper": "조선일보",
+   "title": "[사설] “탄핵 반대 하나로 뭉치라” 張대표 리더십의 마지막 활로",
+   "url": "https://www.chosun.com/opinion/editorial/2026/12/23/IJZUBJZ7HBGPXCCCASYUP5U3IQ/",
+   "summary": ""
+  },
+  {
+   "paper": "조선일보",
+   "title": "[사설] 세상만사에 훈계 하더니 대학생 탄핵 규탄만 침묵하나",
+   "url": "https://www.chosun.com/opinion/editorial/2026/12/23/JWVY44STWBAI5NS6SDHYWH4GQQ/",
+   "summary": ""
+  },
+  {
+   "paper": "중앙일보",
+   "title": "[사설] 청년 일자리 근본 대책 없는 내년 경제정책 방향",
+   "url": "https://www.joongang.co.kr/article/25490009",
+   "summary": ""
+  },
+  {
+   "paper": "중앙일보",
+   "title": "[사설] 폭주 여당 견제 못 하고 ‘흙탕물 싸움’, 이러고도 제1 야당인가",
+   "url": "https://www.joongang.co.kr/article/25490012",
+   "summary": ""
+  },
+  {
+   "paper": "중앙일보",
+   "title": "[사설] 대학생들이 일깨운 민주주의와 삼권분립의 가치",
+   "url": "https://www.joongang.co.kr/article/25490014",
+   "summary": ""
+  },
+  {
+   "paper": "동아일보",
+   "title": "[사설]공기관 174곳 2차 지방行… 기업·일자리 함께 가야 성공",
+   "url": "https://www.donga.com/news/Opinion/article/all/20261223/135258678/2",
+   "summary": ""
+  },
+  {
+   "paper": "동아일보",
+   "title": "[사설]재판소원 첫 인용… 헌재에서 뒤집힌 대법 판결",
+   "url": "https://www.donga.com/news/Opinion/article/all/20261223/135258680/2",
+   "summary": ""
+  },
+  {
+   "paper": "동아일보",
+   "title": "[사설]“민주주의는 그런 게 아니다”… 與 자성과 변화로 답하라",
+   "url": "https://www.donga.com/news/Opinion/article/all/20261223/135258676/2",
+   "summary": ""
+  },
+  {
+   "paper": "한겨레",
+   "title": "[사설] 헌재 ‘재판소원 2건’ 첫 인용, 대법원은 신속히 이행해야",
+   "url": "https://www.hani.co.kr/arti/opinion/editorial/1293406.html",
+   "summary": ""
+  },
+  {
+   "paper": "한겨레",
+   "title": "[사설] 2차 공공기관 이전, 빈틈없는 추진으로 성과 내길",
+   "url": "https://www.hani.co.kr/arti/opinion/editorial/1293409.html",
+   "summary": ""
+  },
+  {
+   "paper": "한겨레",
+   "title": "[사설] 거리로 나선 학생들, 대통령·여당은 책임있게 응답해야",
+   "url": "https://www.hani.co.kr/arti/opinion/editorial/1293425.html",
+   "summary": ""
+  },
+  {
+   "paper": "경향신문",
+   "title": "[사설]공공기관 2차 이전, 지역 성장 생태계 조성이 관건",
+   "url": "https://www.khan.co.kr/article/202612231810001/",
+   "summary": ""
+  },
+  {
+   "paper": "경향신문",
+   "title": "[사설]헌재 첫 재판소원 인용, 기본권 보호 의미 살리되 보완책 강구해야",
+   "url": "https://www.khan.co.kr/article/202612231810011/",
+   "summary": ""
+  },
+  {
+   "paper": "경향신문",
+   "title": "[사설]비대면 진료 본격 시작, 환자 안전 최우선하길",
+   "url": "https://www.khan.co.kr/article/202612231832001/",
+   "summary": ""
+  },
+  {
+   "paper": "부산일보",
+   "title": "[사설] 해수부 이전 1년 과제 산적, 해양수도 갈 길 멀다",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026122217492587726",
+   "summary": ""
+  },
+  {
+   "paper": "부산일보",
+   "title": "[사설] 2차 공공기관 이전 결과에 부울경의 민심 갈린다",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026122217492579332",
+   "summary": ""
+  },
+  {
+   "paper": "한국일보",
+   "title": "편향성 논란 검찰미래위 권고, 대통령 공소취소 빌드업인가",
+   "url": "https://www.hankookilbo.com/news/article/A2026122215530003333",
+   "summary": ""
+  },
+  {
+   "paper": "한국일보",
+   "title": "연명의료 중단 '말기'로 확대, 의학적 안전장치 선행돼야",
+   "url": "https://www.hankookilbo.com/news/article/A2026122215580000652",
+   "summary": ""
+  },
+  {
+   "paper": "한국일보",
+   "title": "與, 대학가와 대화하겠다면 탄핵 철회도 열어 놓는 게 정도",
+   "url": "https://www.hankookilbo.com/news/article/A2026122216150004091",
+   "summary": ""
+  },
+  {
+   "paper": "국민일보",
+   "title": "[사설] 총궐기 대학생들 온다는데⋯ 한치도 변함없는 국회 풍경",
+   "url": "https://www.kmib.co.kr/article/20261222501961",
+   "summary": ""
+  },
+  {
+   "paper": "국민일보",
+   "title": "[사설] 청년보다 노인 일자리 치중한 내년 경제정책 방향",
+   "url": "https://www.kmib.co.kr/article/20261222501964",
+   "summary": ""
+  }
+ ]
+}
