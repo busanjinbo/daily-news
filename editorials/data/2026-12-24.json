@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-24",
+ "title": "12월 24일 사설 브리핑",
+ "publishedText": "발행 2026.12.25 07:11 KST",
+ "generatedText": "생성 2026.12.25 07:11 KST · 사설 브리핑",
+ "footnote": "편집 호출 실패 — 제목·링크만 게재",
+ "papers": [
+  {
+   "name": "조선일보",
+   "count": 3,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "중앙일보",
+   "count": 3,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "동아일보",
+   "count": 3,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "한겨레",
+   "count": 3,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "경향신문",
+   "count": 3,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "부산일보",
+   "count": 2,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "한국일보",
+   "count": 3,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "서울신문",
+   "count": 6,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "세계일보",
+   "count": 6,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "국민일보",
+   "count": 2,
+   "status": "ok",
+   "error": null
+  }
+ ],
+ "topics": [],
+ "etc": [
+  {
+   "paper": "조선일보",
+   "title": "[사설] ‘1차 이전’도 20년째 미완인데 또 174곳 지방으로, 해법 맞나",
+   "url": "https://www.chosun.com/opinion/editorial/2026/12/24/4C4KACPIEZDI5DNZAJXW7LJ7I4/",
+   "summary": ""
+  },
+  {
+   "paper": "조선일보",
+   "title": "[사설] “계엄 반대” 성명 똑같이 안 낸 헌재는 왜 탄핵 대상 아닌가",
+   "url": "https://www.chosun.com/opinion/editorial/2026/12/24/NXGAWTFO75GHXEELJVHPBIXT3I/",
+   "summary": ""
+  },
+  {
+   "paper": "조선일보",
+   "title": "[사설] “선 넘은 탄핵이 계엄만큼 나쁘다” 받아들여야 문제 풀린다",
+   "url": "https://www.chosun.com/opinion/editorial/2026/12/24/K2RPJQ4AHRDCTO4N57BDHPXICY/",
+   "summary": ""
+  },
+  {
+   "paper": "중앙일보",
+   "title": "[사설] 비대면 진료 시행, 편의성 높이되 안전에 빈틈 없어야",
+   "url": "https://www.joongang.co.kr/article/25490394",
+   "summary": ""
+  },
+  {
+   "paper": "중앙일보",
+   "title": "[사설] 한은 보내고 산은 남고…‘공공기관’ 이전 기준은 뭔가",
+   "url": "https://www.joongang.co.kr/article/25490395",
+   "summary": ""
+  },
+  {
+   "paper": "중앙일보",
+   "title": "[사설] 위기의 헌법 질서 지키자는 대학생들의 외침",
+   "url": "https://www.joongang.co.kr/article/25490396",
+   "summary": ""
+  },
+  {
+   "paper": "동아일보",
+   "title": "[사설]농협금융 회장 내정된 금감원 부원장… 이런 경우는 없었다",
+   "url": "https://www.donga.com/news/Opinion/article/all/20261224/135264829/2",
+   "summary": ""
+  },
+  {
+   "paper": "동아일보",
+   "title": "[사설]여야 대치에 팽개쳐진 일몰법안… 민생 걸고 싸우진 말아야",
+   "url": "https://www.donga.com/news/Opinion/article/all/20261224/135264831/2",
+   "summary": ""
+  },
+  {
+   "paper": "동아일보",
+   "title": "[사설]자산 격차에 AI 격차까지… 미래 위협하는 양극화 시한폭탄",
+   "url": "https://www.donga.com/news/Opinion/article/all/20261224/135264827/2",
+   "summary": ""
+  },
+  {
+   "paper": "한겨레",
+   "title": "[사설] 만시지탄 ‘윤이상 재심 무죄’, 다신 이런 일 없어야",
+   "url": "https://www.hani.co.kr/arti/opinion/editorial/1293578.html",
+   "summary": ""
+  },
+  {
+   "paper": "한겨레",
+   "title": "[사설] 불안한 미-중 ‘무역 휴전’, 반도체·희토류 충돌 대비를",
+   "url": "https://www.hani.co.kr/arti/opinion/editorial/1293582.html",
+   "summary": ""
+  },
+  {
+   "paper": "한겨레",
+   "title": "[사설] ‘AI 노동 녹서’ 새로운 사회계약의 나침반 돼야",
+   "url": "https://www.hani.co.kr/arti/opinion/editorial/1293586.html",
+   "summary": ""
+  },
+  {
+   "paper": "경향신문",
+   "title": "[사설]‘트럼프 청구서’에 대응회의, 안보·통상 파고 슬기롭게 넘길",
+   "url": "https://www.khan.co.kr/article/202612241805001/",
+   "summary": ""
+  },
+  {
+   "paper": "경향신문",
+   "title": "[사설]헌법적 권한 절제 요구한 대학생들 목소리, 집권세력은 답해야",
+   "url": "https://www.khan.co.kr/article/202612241810001/",
+   "summary": ""
+  },
+  {
+   "paper": "경향신문",
+   "title": "[사설]빅5 쏠림 깬 상급병원 재편, 세밀한 보완책 서둘러야",
+   "url": "https://www.khan.co.kr/article/202612241821001/",
+   "summary": ""
+  },
+  {
+   "paper": "부산일보",
+   "title": "[사설] 국회 향하는 대학생 총궐기, 여당 탄핵 철회 숙고해야",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026122317585654437",
+   "summary": ""
+  },
+  {
+   "paper": "부산일보",
+   "title": "[사설] 국책은행 서울 남기면서 국가균형발전 말할 자격 있나",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026122317585366831",
+   "summary": ""
+  },
+  {
+   "paper": "한국일보",
+   "title": "금감원·국책은행 서울 남고, 한은만 세종 가는 기준 뭔가",
+   "url": "https://www.hankookilbo.com/news/article/A2026122312220003827",
+   "summary": ""
+  },
+  {
+   "paper": "한국일보",
+   "title": "탄핵 규탄 총궐기 나선 학생들, 대통령이 답할 차례다",
+   "url": "https://www.hankookilbo.com/news/article/A2026122315320004297",
+   "summary": ""
+  },
+  {
+   "paper": "한국일보",
+   "title": "헌재 첫 재판소원 인용, 잘못된 사법관행 바꾸는 계기로",
+   "url": "https://www.hankookilbo.com/news/article/A2026122317000001253",
+   "summary": ""
+  },
+  {
+   "paper": "서울신문",
+   "title": "[사설] 다시 광장에 선 청년들… 與, ‘헌정 수호’ 외침에 응답해야",
+   "url": "https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/24/20261224027005",
+   "summary": ""
+  },
+  {
+   "paper": "서울신문",
+   "title": "[사설] 한은 등 174곳 지방 이전, 갈등 접고 조기 안착에 집중을",
+   "url": "https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/24/20261224027006",
+   "summary": ""
+  },
+  {
+   "paper": "서울신문",
+   "title": "[사설] 전현직 대표 법정다툼까지… 국힘, 끝내 공멸로 가려 하나",
+   "url": "https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/24/20261224027008",
+   "summary": ""
+  },
+  {
+   "paper": "서울신문",
+   "title": "[사설] 금감원 수석부원장의 농협금융 직행, 이해충돌 아닌가",
+   "url": "https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/25/20261225027004",
+   "summary": ""
+  },
+  {
+   "paper": "서울신문",
+   "title": "[사설] 작계 변경, 전작권 전환… 속도보다 대북 억지력 우선을",
+   "url": "https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/25/20261225027006",
+   "summary": ""
+  },
+  {
+   "paper": "서울신문",
+   "title": "[사설] 여야 극한 대치에 일몰법 표류… 민생법안만은 처리해야",
+   "url": "https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/25/20261225027007",
+   "summary": ""
+  },
+  {
+   "paper": "세계일보",
+   "title": "[사설] 대법·헌재, 국민 권익 보호 위한 선의의 경쟁 펼치길",
+   "url": "https://www.segye.com/newsView/20261223516352",
+   "summary": ""
+  },
+  {
+   "paper": "세계일보",
+   "title": "[사설] 2차 지방이전 잣대 들쑥날쑥, 1차 실패 되풀이 안 돼",
+   "url": "https://www.segye.com/newsView/20261223516351",
+   "summary": ""
+  },
+  {
+   "paper": "세계일보",
+   "title": "[사설] 대학생들 12·23 총궐기… 민주당에 민주주의를 묻다",
+   "url": "https://www.segye.com/newsView/20261223516350",
+   "summary": ""
+  },
+  {
+   "paper": "세계일보",
+   "title": "[사설] 지역의료 격차 해소 없이는 균형 발전도 없다",
+   "url": "https://www.segye.com/newsView/20261224512506",
+   "summary": ""
+  },
+  {
+   "paper": "세계일보",
+   "title": "[사설] 대법관 대거 증인 신청, 이제 와 탄핵 사유 찾겠다는 건가",
+   "url": "https://www.segye.com/newsView/20261224512510",
+   "summary": ""
+  },
+  {
+   "paper": "세계일보",
+   "title": "[사설] 청년들의 분노에도 꿈쩍 않는 여당의 오만과 독선",
+   "url": "https://www.segye.com/newsView/20261224512511",
+   "summary": ""
+  },
+  {
+   "paper": "국민일보",
+   "title": "[사설] 2차 공공기관 이전, 숫자에 매몰되면 효과 없다",
+   "url": "https://www.kmib.co.kr/article/20261223501999",
+   "summary": ""
+  },
+  {
+   "paper": "국민일보",
+   "title": "[사설] 대학생들이 외친 민주주의, 기성세대는 부끄럽지 않나",
+   "url": "https://www.kmib.co.kr/article/20261223501998",
+   "summary": ""
+  }
+ ]
+}
