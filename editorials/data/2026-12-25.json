@@ -1,0 +1,192 @@
+{
+ "date": "2026-12-25",
+ "title": "12월 25일 사설 브리핑",
+ "publishedText": "발행 2026.12.26 07:09 KST",
+ "generatedText": "생성 2026.12.26 07:09 KST · 사설 브리핑",
+ "footnote": "서울신문 사설 미수집(DAY 게시 0건(휴간·미게재 가능)) / 세계일보 사설 미수집(DAY 게시 0건(휴간·미게재 가능)) / 편집 호출 실패 — 제목·링크만 게재",
+ "papers": [
+  {
+   "name": "조선일보",
+   "count": 3,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "중앙일보",
+   "count": 3,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "동아일보",
+   "count": 3,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "한겨레",
+   "count": 2,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "경향신문",
+   "count": 2,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "부산일보",
+   "count": 2,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "한국일보",
+   "count": 3,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "서울신문",
+   "count": 0,
+   "status": "missing",
+   "error": "DAY 게시 0건(휴간·미게재 가능)"
+  },
+  {
+   "name": "세계일보",
+   "count": 0,
+   "status": "missing",
+   "error": "DAY 게시 0건(휴간·미게재 가능)"
+  },
+  {
+   "name": "국민일보",
+   "count": 2,
+   "status": "ok",
+   "error": null
+  }
+ ],
+ "topics": [],
+ "etc": [
+  {
+   "paper": "조선일보",
+   "title": "[사설] 김명수 전 합참 무죄, 억지 ‘내란 몰이’ 역풍이 분다",
+   "url": "https://www.chosun.com/opinion/editorial/2026/12/25/F4UVOZ5VLJENJNNPP2O7EIHOKA/",
+   "summary": ""
+  },
+  {
+   "paper": "조선일보",
+   "title": "[사설] 진짜 5·18 정신 일깨워준 전남대 학생총회",
+   "url": "https://www.chosun.com/opinion/editorial/2026/12/25/ALMDH7OYDNFKBKODKJYNPGJH4A/",
+   "summary": ""
+  },
+  {
+   "paper": "조선일보",
+   "title": "[사설] 시대 못 읽고 오작동하는 86세대, 퇴장이 멀지 않은 건가",
+   "url": "https://www.chosun.com/opinion/editorial/2026/12/25/BWDOJ4QQVNGOVNMUUJWPVQIA4M/",
+   "summary": ""
+  },
+  {
+   "paper": "중앙일보",
+   "title": "[사설] 더 심해진 자산불평등…일자리 없인 격차 해소 어렵다",
+   "url": "https://www.joongang.co.kr/article/25490732",
+   "summary": ""
+  },
+  {
+   "paper": "중앙일보",
+   "title": "[사설] 민주당에 5·18 정신 되물은 전남대 학생들",
+   "url": "https://www.joongang.co.kr/article/25490737",
+   "summary": ""
+  },
+  {
+   "paper": "중앙일보",
+   "title": "[사설] 전시 방어력 낮추는 전작권 전환은 안 된다",
+   "url": "https://www.joongang.co.kr/article/25490739",
+   "summary": ""
+  },
+  {
+   "paper": "동아일보",
+   "title": "[사설]끝이 보이는 전기차 캐즘… 이젠 속도전에 초격차 싸움",
+   "url": "https://www.donga.com/news/Opinion/article/all/20261225/135268310/2",
+   "summary": ""
+  },
+  {
+   "paper": "동아일보",
+   "title": "[사설]“국가시험 AI 커닝 의심 8901명”… 엄두도 못 내게 발본색원을",
+   "url": "https://www.donga.com/news/Opinion/article/all/20261225/135268312/2",
+   "summary": ""
+  },
+  {
+   "paper": "동아일보",
+   "title": "[사설]‘美 반도체, 中 로봇’ 수출 통제… 韓 생존 위한 틈새 전략 찾아야",
+   "url": "https://www.donga.com/news/Opinion/article/all/20261225/135268308/2",
+   "summary": ""
+  },
+  {
+   "paper": "한겨레",
+   "title": "[사설] 경제지표 호조에도 썰렁한 연말 특수, 내수·자영업 활력 살릴 대책 절실",
+   "url": "https://www.hani.co.kr/arti/opinion/editorial/1293721.html",
+   "summary": ""
+  },
+  {
+   "paper": "한겨레",
+   "title": "[사설] 불법 정치자금 길 터준 윤석열 ‘공짜 여론조사 무죄’ 대법 판결",
+   "url": "https://www.hani.co.kr/arti/opinion/editorial/1293723.html",
+   "summary": ""
+  },
+  {
+   "paper": "경향신문",
+   "title": "[사설]헌재는 대법원장 탄핵 심판 집중심리로 신속·충실하게 결론내야",
+   "url": "https://www.khan.co.kr/article/202612251609001/",
+   "summary": ""
+  },
+  {
+   "paper": "경향신문",
+   "title": "[사설]10년 전보다 쪼그라든 30대 순자산, 이래도 구조개혁 머뭇거릴텐가",
+   "url": "https://www.khan.co.kr/article/202612251707001/",
+   "summary": ""
+  },
+  {
+   "paper": "부산일보",
+   "title": "[사설] 재판소원 첫 인용, 사법체계 혼란으로 이어져선 안 돼",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026122417352184509",
+   "summary": ""
+  },
+  {
+   "paper": "부산일보",
+   "title": "[사설] 원칙 흔들린 2차 공공기관 이전, 지역 반발 자초했다",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026122417352179480",
+   "summary": ""
+  },
+  {
+   "paper": "한국일보",
+   "title": "금감원 2인자 농협금융 회장 내정, 이러면서 '참호 구축' 꾸짖나",
+   "url": "https://www.hankookilbo.com/news/article/A2026122413160000774",
+   "summary": ""
+  },
+  {
+   "paper": "한국일보",
+   "title": "혐오·분열의 정치 딛고, 미래 세대가 보여준 숙의와 포용",
+   "url": "https://www.hankookilbo.com/news/article/A2026122414170005417",
+   "summary": ""
+  },
+  {
+   "paper": "한국일보",
+   "title": "법원이 제동 건 장동혁 징계 정치, 공당 면모 훼손 책임져야",
+   "url": "https://www.hankookilbo.com/news/article/A2026122416130000204",
+   "summary": ""
+  },
+  {
+   "paper": "국민일보",
+   "title": "[사설] 불확실성 걷어낸 최태원·SK그룹, ‘미래’에 전력 쏟아야",
+   "url": "https://www.kmib.co.kr/article/20261224501736",
+   "summary": ""
+  },
+  {
+   "paper": "국민일보",
+   "title": "[사설] 예수 오신 날 우리 사회의 아픔을 바라본다",
+   "url": "https://www.kmib.co.kr/article/20261224501733",
+   "summary": ""
+  }
+ ]
+}
