@@ -36,7 +36,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);lett
 #app{width:100%;max-width:600px;display:flex;flex-direction:column;min-height:100vh}
 button{font:inherit;color:inherit;cursor:pointer}
 button:disabled{opacity:.35;cursor:default}
-.top-head,.sub,.watch h3,.watch p,.sec-head h2,.rank-row,.card-title,.card-deadline,.card-summary,.related-item{font-size:calc(var(--px) * var(--fs))}
+.top-head,.sub,.watch h3,.watch p,.sec-head h2,.rank-row,.card-title,.card-deadline,.card-lede,.card-src,.card-summary,.related-item{font-size:calc(var(--px) * var(--fs))}
 
 header.mast{padding:16px 22px 0}
 .mast-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:6px;border-bottom:1px solid var(--ink);
@@ -67,9 +67,10 @@ header.mast{padding:16px 22px 0}
 .tab-btn.active{background:var(--inv-bg);color:var(--inv-fg);font-weight:700}
 
 .viewport{flex:1;overflow:hidden;position:relative;touch-action:pan-y}
-.track{display:flex;height:100%;transition:transform .35s cubic-bezier(.22,.61,.36,1)}
+.track{display:flex;align-items:flex-start;transition:transform .35s cubic-bezier(.22,.61,.36,1)}
 .track.dragging{transition:none}
-.panel{flex:none;width:100%;height:100%;overflow-y:auto;padding:22px 22px 48px}
+.panel{flex:none;width:100%;padding:22px 22px 48px}
+.panel[inert]{max-height:100vh;overflow:hidden} /* closed tabs must not stretch the page */
 
 .kicker{margin:0 0 8px;font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:0;color:var(--red)}
 .top-head{margin:0 0 22px;font-family:var(--serif);--px:22px;font-weight:700;line-height:1.4;letter-spacing:-.02em}
@@ -82,7 +83,7 @@ header.mast{padding:16px 22px 0}
 .watch p{margin:0;padding:12px 0;border-bottom:1px solid var(--rule);--px:17px;line-height:1.7}
 .watch p:last-child{border-bottom:none}
 
-.sec-head{display:flex;align-items:baseline;justify-content:space-between;border-bottom:3px double var(--ink);padding-bottom:6px}
+.sec-head{display:flex;align-items:center;justify-content:space-between;border-bottom:3px double var(--ink);padding-bottom:6px}
 .sec-head h2{margin:0;font-family:var(--serif);--px:22px;font-weight:700;line-height:1.3;letter-spacing:-.02em}
 .sec-head span{font-family:var(--sans);font-size:13px;color:var(--sub)}
 .rank{padding:12px 0;border-bottom:1px solid var(--ink);font-family:var(--sans)}
@@ -90,15 +91,26 @@ header.mast{padding:16px 22px 0}
 .rank-row b{color:var(--red)}
 .rank-row i{flex:1;border-bottom:1px dotted var(--sub)}
 .rank-row strong{white-space:nowrap}
-.card{padding:28px 0;border-bottom:1px solid var(--ink)}
+.card{border-bottom:1px solid var(--ink)}
+.card summary{position:relative;padding:20px 32px 18px 0;cursor:pointer;list-style:none}
+.card summary::-webkit-details-marker{display:none}
+.card summary::after{content:"+";position:absolute;right:4px;top:18px;font-size:22px;line-height:1.2;color:var(--sub)}
+.card[open] summary::after{content:"−"}
+.card[open] .card-lede{display:none}
+.card-body{padding:0 0 24px}
+.card-lede{margin:0;--px:16px;line-height:1.65;color:var(--sub);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card-src{display:inline-block;margin-top:12px;padding:8px 0;--px:15px;font-weight:700}
+.open-all{min-height:36px;padding:0 10px;border:1px solid var(--rule);border-radius:18px;background:transparent;font-size:13px;font-weight:600}
+.memo summary{padding:10px 0;cursor:pointer;font-weight:600}
+.memo div{white-space:pre-line}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 .card-title{display:block;margin:0 0 8px;font-family:var(--serif);--px:19px;font-weight:700;line-height:1.4;letter-spacing:-.015em;color:var(--ink);text-decoration:none}
 a.card-title:hover{text-decoration:underline}
-.card-byline{margin:0 0 14px;font-family:var(--sans);font-size:13px;font-weight:500;letter-spacing:0;color:var(--sub)}
+.card-byline{margin:0 0 8px;font-family:var(--sans);font-size:13px;font-weight:500;letter-spacing:0;color:var(--sub)}
 .card-deadline{margin:0 0 14px;font-family:var(--sans);--px:14px;font-weight:700;color:var(--red)}
 .card-summary{margin:0;--px:17px;line-height:1.75}
 .related{margin-top:16px;padding:12px 14px;background:var(--box);font-family:var(--sans);display:flex;flex-direction:column;gap:6px}
 .related-item{--px:14px;line-height:1.55;color:var(--sub)}
-.yt-tag{color:var(--red);font-weight:700;margin-right:4px}
 .empty-state{padding:80px 0;text-align:center;font-size:15px;color:var(--sub)}
 footer{margin:0 22px;padding:16px 0 24px;border-top:3px double var(--ink);display:flex;flex-direction:column;gap:3px;
   font-family:var(--sans);font-size:13px;color:var(--sub);line-height:1.5}
@@ -169,7 +181,6 @@ footer{margin:0 22px;padding:16px 0 24px;border-top:3px double var(--ink);displa
   .panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px;align-content:start;padding:28px 0 48px}
   .panel>.sec-head,.panel>.rank,.panel>.watch,.panel>.top-head,.panel>.kicker,.panel>.subs,.panel>.empty-state{grid-column:1/-1}
   .top-head{--px:30px}
-  .card{padding:24px 0}
   footer{grid-column:2;margin:0;padding-top:20px}
   /* editorial */
   .ed-sum{margin-top:22px}
@@ -324,9 +335,12 @@ footer{margin:0 22px;padding:16px 0 24px;border-top:3px double var(--ink);displa
     });
   }
 
+  function safeUrl(u){ return /^https?:\/\//.test(u || '') ? u : ''; }
+
   function linkOrSpan(cls, url, text){
     var t = esc(text);
-    if (url && url !== '#') return '<a class="' + cls + '" href="' + esc(url) + '" target="_blank" rel="noopener">' + t + '</a>';
+    url = safeUrl(url);
+    if (url) return '<a class="' + cls + '" href="' + esc(url) + '" target="_blank" rel="noopener">' + t + '</a>';
     return '<span class="' + cls + '">' + t + '</span>';
   }
 
@@ -347,18 +361,20 @@ footer{margin:0 22px;padding:16px 0 24px;border-top:3px double var(--ink);displa
 
   function renderCard(c){
     var related = (c.related||[]).map(function(r){
-      var yt = /youtu\.?be/.test(r.url || '') ? '<span class="yt-tag">▶ 영상</span>' : '';
-      return '<div class="related-item">' + yt + linkOrSpan('', r.url, r.title) +
+      return '<div class="related-item">' + linkOrSpan('', r.url, r.title) +
         ' — ' + esc(r.media) + ' · ' + esc(r.date) + '</div>';
     }).join('');
     var chips = (c.chips||[]).length ? '<p class="kicker">' + c.chips.map(esc).join(' · ') + '</p>' : '';
-    return '<article class="card">' + chips +
-      linkOrSpan('card-title', c.url, c.title) +
+    var text = String(c.summary || '');
+    return '<details class="card"><summary>' + chips +
+      '<span class="card-title">' + esc(c.title) + '</span>' +
       '<p class="card-byline">' + esc(c.media) + ' · ' + esc(c.time) + '</p>' +
       (c.deadline ? '<p class="card-deadline">⏱ ' + esc(c.deadline) + '</p>' : '') +
-      '<p class="card-summary">' + esc(c.summary) + '</p>' +
+      '<p class="card-lede">' + esc(text) + '</p></summary>' +
+      '<div class="card-body"><p class="card-summary">' + esc(text) + '</p>' +
+      (safeUrl(c.url) ? linkOrSpan('card-src', c.url, '기사 원문 보기') : '') +
       (related ? '<div class="related">'+related+'</div>' : '') +
-      '</article>';
+      '</div></details>';
   }
 
   function renderIssues(s){
@@ -372,7 +388,7 @@ footer{margin:0 22px;padding:16px 0 24px;border-top:3px double var(--ink);displa
   function renderPanel(s){
     if (s.type === 'summary') return renderSummary(s);
     var m = /^(\d+)\s*(.*)$/.exec(s.label || '');
-    var head = '<div class="sec-head"><h2>' + esc(m ? m[2] : s.label) + '</h2>' + (m ? '<span>' + esc(m[1]) + '면</span>' : '') + '</div>';
+    var head = '<div class="sec-head"><h2>' + esc(m ? m[2] : s.label) + '</h2>' + ((s.cards || []).length ? '<button class="open-all">모두 펼치기</button>' : '') + '</div>';
     if (s.type === 'empty') return head + '<div class="empty-state">' + esc(s.text || '오늘 해당 사안 없음') + '</div>';
     return head + renderIssues(s);
   }
@@ -387,7 +403,7 @@ footer{margin:0 22px;padding:16px 0 24px;border-top:3px double var(--ink);displa
     var data = state.cache[state.date];
     var app = document.getElementById('app');
     if (!data){
-      app.innerHTML = '<div style="padding:60px 20px;text-align:center;color:var(--text-secondary)">불러오는 중…</div>';
+      app.innerHTML = '<div style="padding:60px 20px;text-align:center;color:var(--sub)">불러오는 중…</div>';
       return;
     }
     var secs = data.sections.filter(function(s){ return !/조선동향/.test(s.label || ''); }); // 과거 날짜 데이터의 조선동향 제외
@@ -398,7 +414,7 @@ footer{margin:0 22px;padding:16px 0 24px;border-top:3px double var(--ink);displa
       return '<button class="tab-btn' + (i===state.tab?' active':'') + '" data-tab="'+i+'" aria-pressed="' + (i===state.tab) + '"><span>' + esc(tabLabel(label)) + '</span>' + (i ? '<span class="tab-n">' + ((secs[i-1].cards || []).length || '') + '</span>' : '') + '</button>';
     }).join('');
     var track = panels.map(function(p){
-      return '<div class="panel">' + renderPanel(p) + '</div>';
+      return '<div class="panel" inert>' + renderPanel(p) + '</div>';
     }).join('');
     var dark = isDark();
 
@@ -425,7 +441,7 @@ footer{margin:0 22px;padding:16px 0 24px;border-top:3px double var(--ink);displa
       '<div class="viewport" id="viewport">' +
         '<div class="track" id="track" style="transform:translateX(-' + (state.tab*100) + '%)">' + track + '</div>' +
       '</div>' +
-      '<footer><div>' + esc(data.footnote||'') + '</div><div>' + esc(data.generatedText||'') + '</div></footer>';
+      '<footer>' + (data.footnote ? '<details class="memo"><summary>수집·편집 메모 (제외한 기사 목록)</summary><div>' + esc(data.footnote) + '</div></details>' : '') + '<div>요약은 AI가 작성했습니다. 정확한 내용은 원문에서 확인하세요.</div><div>' + esc(data.generatedText||'') + '</div></footer>';
 
     hideIntro();
     wireModeSwitch();
@@ -437,6 +453,15 @@ footer{margin:0 22px;padding:16px 0 24px;border-top:3px double var(--ink);displa
     });
     document.getElementById('themeBtn').addEventListener('click', toggleTheme);
     document.getElementById('historyBtn').addEventListener('click', openHistory);
+    Array.prototype.forEach.call(app.querySelectorAll('.open-all'), function(btn){
+      btn.addEventListener('click', function(){
+        var cards = btn.closest('.panel').querySelectorAll('.card');
+        var open = btn.textContent === '모두 펼치기';
+        Array.prototype.forEach.call(cards, function(c){ c.open = open; });
+        btn.textContent = open ? '모두 접기' : '모두 펼치기';
+      });
+    });
+    showPanel();
 
     var vp = document.getElementById('viewport');
     var trackEl = document.getElementById('track');
@@ -489,8 +514,17 @@ footer{margin:0 22px;padding:16px 0 24px;border-top:3px double var(--ink);displa
   }
   setTimeout(hideIntro, 6000); // never block the page if data loading fails
 
+  function showPanel(){
+    Array.prototype.forEach.call(document.querySelectorAll('.panel'), function(p, i){ p.inert = i !== state.tab; });
+  }
+
   function setTab(i){
+    var prev = state.tab;
     state.tab = Math.max(0, Math.min(TABS.length - 1, i));
+    showPanel();
+    var top = document.getElementById('viewport').getBoundingClientRect().top + window.scrollY - document.querySelector('.tabbar').offsetHeight;
+    if (matchMedia('(min-width:1000px)').matches) top = 0; // PC: tabs sit in the left rail
+    if (state.tab !== prev && window.scrollY > top) window.scrollTo(0, top); // start each section at its first card
     var track = document.getElementById('track');
     track.classList.remove('dragging');
     track.style.transform = 'translateX(-' + (state.tab*100) + '%)';
@@ -508,14 +542,19 @@ footer{margin:0 22px;padding:16px 0 24px;border-top:3px double var(--ink);displa
 
   function loadDate(date){
     if (state.cache[date]){ state.date = date; state.tab = 0; render(); history.replaceState(null, '', '?date=' + date); return; }
-    fetch('data/' + date + '.json').then(function(r){ return r.json(); }).then(function(data){
+    fetch('data/' + date + '.json').then(function(r){ if (!r.ok) throw 0; return r.json(); }).then(function(data){
       state.cache[date] = data;
       state.date = date;
       state.tab = 0;
       if (state.mode !== 'brief') return;
       render();
       history.replaceState(null, '', '?date=' + date);
-    });
+    }).catch(loadFailed);
+  }
+  function loadFailed(){
+    if (state.mode !== 'brief') return;
+    document.getElementById('app').innerHTML = '<div class="empty-state">브리핑을 불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.</div>';
+    hideIntro();
   }
 
 
@@ -563,11 +602,10 @@ footer{margin:0 22px;padding:16px 0 24px;border-top:3px double var(--ink);displa
   }
 
   function abbr(n){ return String(n || ''); } // full paper names, no abbreviation
-  function edUrl(u){ return /^https?:\/\//.test(u || '') ? u : ''; }
   function edItem(it, plain){
     var body = plain ? '' : '<p>' + (it.summary ? esc(it.summary) : '요약 없음 — 원문 링크 참고') + '</p>';
     return '<article class="ed-item' + (plain ? ' plain' : '') + '"><span class="ed-badge">' + esc(abbr(it.paper)) + '</span>' +
-      linkOrSpan('card-title', edUrl(it.url), it.title) + body + '</article>';
+      linkOrSpan('card-title', it.url, it.title) + body + '</article>';
   }
   function edSec(no, title, count, ctx, items, plain){
     return '<section class="ed-sec" id="ed-sec-' + (no || 'etc') + '"><div class="sec-head">' + (no ? '<span class="ed-no">' + no + '</span>' : '') +
@@ -708,7 +746,7 @@ footer{margin:0 22px;padding:16px 0 24px;border-top:3px double var(--ink);displa
     var requested = qs('date');
     var initial = (requested && state.manifest.indexOf(requested) !== -1) ? requested : state.manifest[state.manifest.length - 1];
     loadDate(initial);
-  }).catch(function(){ if (state.mode === 'brief') throw 0; });
+  }).catch(loadFailed);
 })();
 </script>
 </body>
