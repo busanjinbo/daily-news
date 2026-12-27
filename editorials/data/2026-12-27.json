@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-27",
+ "title": "12월 27일 사설 브리핑",
+ "publishedText": "발행 2026.12.28 06:41 KST",
+ "generatedText": "생성 2026.12.28 06:41 KST · 사설 브리핑",
+ "footnote": "조선일보 사설 미수집(DAY 게시 0건(휴간·미게재 가능)) / 중앙일보 사설 미수집(DAY 게시 0건(휴간·미게재 가능)) / 부산일보 사설 미수집(DAY 게시 0건(휴간·미게재 가능)) / 한국일보 사설 미수집(DAY 게시 0건(휴간·미게재 가능)) / 국민일보 사설 미수집(DAY 게시 0건(휴간·미게재 가능)) / 편집 호출 실패 — 제목·링크만 게재",
+ "papers": [
+  {
+   "name": "조선일보",
+   "count": 0,
+   "status": "missing",
+   "error": "DAY 게시 0건(휴간·미게재 가능)"
+  },
+  {
+   "name": "중앙일보",
+   "count": 0,
+   "status": "missing",
+   "error": "DAY 게시 0건(휴간·미게재 가능)"
+  },
+  {
+   "name": "동아일보",
+   "count": 3,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "한겨레",
+   "count": 3,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "경향신문",
+   "count": 3,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "부산일보",
+   "count": 0,
+   "status": "missing",
+   "error": "DAY 게시 0건(휴간·미게재 가능)"
+  },
+  {
+   "name": "한국일보",
+   "count": 0,
+   "status": "missing",
+   "error": "DAY 게시 0건(휴간·미게재 가능)"
+  },
+  {
+   "name": "서울신문",
+   "count": 3,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "세계일보",
+   "count": 3,
+   "status": "ok",
+   "error": null
+  },
+  {
+   "name": "국민일보",
+   "count": 0,
+   "status": "missing",
+   "error": "DAY 게시 0건(휴간·미게재 가능)"
+  }
+ ],
+ "topics": [],
+ "etc": [
+  {
+   "paper": "동아일보",
+   "title": "[사설]호주 SNS 규제하니 “폰 대신 친구”… 먼저 발의한 우리는?",
+   "url": "https://www.donga.com/news/Opinion/article/all/20261227/135273258/2",
+   "summary": ""
+  },
+  {
+   "paper": "동아일보",
+   "title": "[사설]李 “권한은 의사 반해 강제할 수 있는 힘”… 설득부터 하고 할 말",
+   "url": "https://www.donga.com/news/Opinion/article/all/20261227/135273260/2",
+   "summary": ""
+  },
+  {
+   "paper": "동아일보",
+   "title": "[사설]“핵잠 건조 시작”… 한미 공동의 로드맵부터 서둘러야",
+   "url": "https://www.donga.com/news/Opinion/article/all/20261227/135273256/2",
+   "summary": ""
+  },
+  {
+   "paper": "한겨레",
+   "title": "[사설] 한은 새해도 ‘금리인상’ 시사, 취약계층 고통 살피길",
+   "url": "https://www.hani.co.kr/arti/opinion/editorial/1293845.html",
+   "summary": ""
+  },
+  {
+   "paper": "한겨레",
+   "title": "[사설] 이 대통령 “핵잠 건조 시작”, 대미 안보협상 속도 내야",
+   "url": "https://www.hani.co.kr/arti/opinion/editorial/1293846.html",
+   "summary": ""
+  },
+  {
+   "paper": "한겨레",
+   "title": "[사설] ‘탈의실 불법 촬영’ 외식 브랜드 본사 책임 강화해야",
+   "url": "https://www.hani.co.kr/arti/opinion/editorial/1293864.html",
+   "summary": ""
+  },
+  {
+   "paper": "경향신문",
+   "title": "[사설]여야, 조희대 탄핵과 무관한 일몰법안에 입법 책임 다하라",
+   "url": "https://www.khan.co.kr/article/202612271810001/",
+   "summary": ""
+  },
+  {
+   "paper": "경향신문",
+   "title": "[사설]새해 반도체 빼곤 경기 빨간불, 비상한 대응으로 헤쳐나가길",
+   "url": "https://www.khan.co.kr/article/202612271816001/",
+   "summary": ""
+  },
+  {
+   "paper": "경향신문",
+   "title": "[사설]소비자 우롱하는 친환경 캠페인, 실효성 있는 감시 체계 마련해야",
+   "url": "https://www.khan.co.kr/article/202612271830001/",
+   "summary": ""
+  },
+  {
+   "paper": "서울신문",
+   "title": "[사설] 중고생도 나섰는데 대통령 침묵·與 요지부동 언제까지",
+   "url": "https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/28/20261228027004",
+   "summary": ""
+  },
+  {
+   "paper": "서울신문",
+   "title": "[사설] 군부대 경비 민간 위탁, 경계 공백 우려 면밀히 살펴야",
+   "url": "https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/28/20261228027005",
+   "summary": ""
+  },
+  {
+   "paper": "서울신문",
+   "title": "[사설] 美 반도체 통제, 中 희토류 위협… 공급망 방파제 구축 시급",
+   "url": "https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/28/20261228027007",
+   "summary": ""
+  },
+  {
+   "paper": "세계일보",
+   "title": "[사설] AI로 얼굴까지 훔치는 北 해킹, 안보 차원서 대응해야",
+   "url": "https://www.segye.com/newsView/20261227507842",
+   "summary": ""
+  },
+  {
+   "paper": "세계일보",
+   "title": "[사설] 핵연료 합의 없는 핵잠 건조, 선후 바뀌었다",
+   "url": "https://www.segye.com/newsView/20261227507843",
+   "summary": ""
+  },
+  {
+   "paper": "세계일보",
+   "title": "[사설] 교복 입은 학생까지 길거리로… 민심에 귀 막은 여권",
+   "url": "https://www.segye.com/newsView/20261227507847",
+   "summary": ""
+  }
+ ]
+}
